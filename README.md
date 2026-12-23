@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hello, I'm LisbonWalters 📷
 
-<!--
-**LisbonWalters/LisbonWalters** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer · TypeScript, React & Node.js
 
-Here are some ideas to get you started:
+I'm a freelance developer. Programmer by day, tinkerer by night. Writing from Pune India.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Who am I
+
+- 🎯 Interested in open source and clean code
+- 💬 Ask me about side projects
+- 📍 Based in Pune India
+- 🗣️ Speaks Bulgarian
+
+## Curious about
+
+- open source
+- clean code
+
+---
+
+_Premature optimization is the root of all evil. — Donald Knuth_
